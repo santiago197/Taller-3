@@ -1,0 +1,4 @@
+ejecucion,prueba_rapida,corte_informacion,ultimo_dia_datos,origen_pronostico,imputacion,variante_final,mae_val_final,mae_val_mejor_baseline,semillas,variantes_desde_cache,tensorflow,duracion_min
+2026-12-09T22:58:36,False,2026-12-07 00:00:00,2026-12-06,2026-12-06,estaciones,salida recursiva,4.152,4.418,"[0, 1, 2]",True,2.18.1,209.7
+2026-12-09T23:43:45,False,2026-12-07 00:00:00,2026-12-06,2026-12-06,estaciones,salida recursiva,4.126,4.418,"[0, 1, 2]",True,2.18.1,201.7
+2026-12-11T21:27:41,False,2026-12-07 00:00:00,2026-12-06,2026-12-06,estaciones,salida recursiva,4.126,4.418,"[0, 1, 2]",True,2.18.1,11.3

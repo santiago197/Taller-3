@@ -11,12 +11,13 @@ Solo se usa información disponible hasta el **domingo 6 de diciembre de 2026 a 
 | Archivo | Qué es |
 |---|---|
 | `01_extraccion_RMCAB_PM25.ipynb` | Notebook base del curso: descarga los datos horarios de la API de la RMCAB. |
-| `rmcab_horario.csv` | Datos horarios crudos (salida del notebook 01). |
+| `rmcab_horario.csv` | Datos horarios crudos (salida del notebook 01). No se incluye en el zip: es idéntico a la copia congelada (mismo md5). |
+| `Informe_Taller3_P005.pdf` | Informe: datos e imputación, baselines, arquitecturas comparadas y decisión final. |
 | `02_modelado_PM25.ipynb` | Exploración, imputación, baselines, validación *walk-forward*, variantes recurrentes, modelo final, pronóstico y análisis posterior. |
 | `entrega/rmcab_horario_hasta_2026-12-06.csv` | Copia congelada (solo lectura) de los datos con que se generó la entrega. Su md5 se imprime en la sección 1 del notebook 02. |
 | `pronostico_P005.csv` | Pronóstico entregado: 16 filas, validado con `validar_entrega()`. |
 | `bitacora_corridas.csv` | Una fila por corrida completa: fecha, corte, variante final y MAE de validación. |
-| `cache/` | Predicciones de validación guardadas por variante (ver «Caché»). |
+| `cache/` | Predicciones de validación guardadas por variante (ver «Caché»). Se crea al ejecutar; no se incluye en el zip. |
 | `requirements.txt` / `requirements-lock.txt` | Librerías principales / todas las dependencias con versión exacta. |
 
 ## Cómo reproducir
